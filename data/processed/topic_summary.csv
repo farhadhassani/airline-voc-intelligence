@@ -1,0 +1,3 @@
+Topic,Count,Name,Representation,Representative_Docs
+0,1946,0_united_flight_usairways_americanair,"['united', 'flight', 'usairways', 'americanair', 'southwestair', 'jetblue', 'cancelled', 'thanks', 'just', 'url']","['@AmericanAir anything you can do?', ""@USAirways any update on this flight?It's more than three hours delayed. Thank you."", '@SouthwestAir my flight is Cancelled Flightled due to weather. What next ?']"
+1,20,1_fleek_fleets_url_jetblue,"['fleek', 'fleets', 'url', 'jetblue', 'rt', 'stop', 'oh', 'ballin', 'caucasity', 'moves']","[""“@JetBlue: Our fleet's on fleek. <URL> <URL>"", ""Please don't. RT “@JetBlue: Our fleet's on fleek. <URL>"", ""👉🚪RT @JetBlue: Our fleet's on fleek. <URL>""]"
